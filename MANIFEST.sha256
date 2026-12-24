@@ -304,7 +304,7 @@ d7b90dda4bc73957ee5e52b1b579f81d9a233dba5d5010ad5e194926e54de062  ./m9/control_e
 3a12689ba5cd3ea139d2f340d9b258298ba9acdc16f24aa91d4bfcfbdde46658  ./m9/gen_ext9.py
 b1c5b70a04262544708e6a35f126f73be5be631be31faf8e004ae03da124579e  ./m9/issue1_rerun/README.md
 3fffbdb3083ec1d493c347e35f945365e7943e22f11cb3a2a6ddc1db6785d263  ./m9/issue1_rerun/check_logs.py
-272c1b1158fa68de9af01d5b7c7bc6b0948b55a994bc814f93e8d66a9bfa3460  ./m9/issue1_rerun/count.cpp
+40428f174e6278608cee2f5962e8c91e7fbe5342b76fb5707775e67161590902  ./m9/issue1_rerun/count.cpp
 9bd2efdda85652db26c218afeb3f8e16ab92067369ca4e3092dc2efc646a7200  ./m9/issue1_rerun/logs/0221_0of2.log
 05dce5efd76c1d70d70266bfbca4b64cc226542f2c1d9c09d82a56ed0a5b1106  ./m9/issue1_rerun/logs/0221_1of2.log
 bdc6df78242b894c0d6bdfabc153dbe656d960cea6ce722f5ae231d071e470e7  ./m9/issue1_rerun/logs/0311_0of2.log

@@ -116,7 +116,7 @@ int main(int argc,char**argv){ setpriority(PRIO_PROCESS,0,19); K=atoi(argv[1]);n
  for(int q=0;2*q<=E;q++)for(int d1=E;d1>=0;d1--)for(int d2=d1;d2>=0;d2--){int d3=E-2*q-d1-d2;if(d3<0||d3>d2)continue;P={q,d1,d2,d3};string nm=to_string(q)+to_string(d1)+to_string(d2)+to_string(d3);
   if(only!="all"&&only!=nm)continue; setprof(P);recs.clear();cur.assign(n,0);memset(cnt,0,sizeof cnt);rawseq=0;gen(0);total+=recs.size();
   vector<V> R(recs.begin(),recs.end());vector<int>Hs;int okh=0;for(auto&r:R){Hs.push_back(hmask(r));okh+=pc(Hs.back())<=K;}
-  {map<int,int>h;for(int x:Hs)h[pc(x)]++;printf("maxhigh %d hist",h.rbegin()->first);for(auto&k:h)printf(" %d:%d",k.first,k.second);puts("");}
+  {map<int,int>h;for(int x:Hs)h[pc(x)]++;printf("maxhigh %d hist",h.empty()?-1:h.rbegin()->first);for(auto&k:h)printf(" %d:%d",k.first,k.second);puts("");}
   printf("%s recs %zu raw %ld with<=K high %d",nm.c_str(),R.size(),rawseq,okh);fflush(stdout);
   if(mode=="recs"){for(auto&r:R){for(int i=0;i<n;i++)rf<<(tm_[i]|r[i]<<3)<<' ';rf<<"7\n";}puts("");continue;}
   for(int j=0;j<3;j++){TB[j]=0;for(int i=0;i<n;i++)TB[j]|=(tm_[i]>>j&1)<<i;}
