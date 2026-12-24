@@ -85,9 +85,11 @@ $C(76,16,3) \le 156$ (167) and $C(95,20,3) \le 155$ (160), added 2026-10-07. See
 
 ## Archive
 
-Release v6 is archived at Zenodo: [doi:10.5281/zenodo.24468324](https://doi.org/10.5281/zenodo.24468324)
-(all versions: [doi:10.5281/zenodo.23063929](https://doi.org/10.5281/zenodo.23063929)). v6 (2026-11-23) adds a note on
-other results for the `upper/` cells; `family/` and `m9/` are as in v5,
+Release v7 is archived at Zenodo: [doi:10.5281/zenodo.25603546](https://doi.org/10.5281/zenodo.25603546)
+(all versions: [doi:10.5281/zenodo.23063929](https://doi.org/10.5281/zenodo.23063929)). v7 (2026-12-24) adds
+`m9/issue1_rerun/`, a re-run of the case split from issue 1, without proof certificates. v6 (2026-11-23),
+[doi:10.5281/zenodo.24468324](https://doi.org/10.5281/zenodo.24468324), adds a note on
+other results for the `upper/` cells; `family/` and `m9/` are there as in v5,
 [doi:10.5281/zenodo.24020150](https://doi.org/10.5281/zenodo.24020150), the version cited by the paper. v5 (2026-11-06) adds the finished
 re-runs of cases 1175 and 1376 and the link-list completeness certificate to `m9/`, which first appears in release v4
 (2026-11-01), [doi:10.5281/zenodo.23860911](https://doi.org/10.5281/zenodo.23860911). Earlier release: v3,
