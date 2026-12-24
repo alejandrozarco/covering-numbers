@@ -77,6 +77,12 @@ AI reviews, not peer review. Each was run independently of the agents that did t
 
 Agreement between AI reviews is limited evidence: they may share blind spots, and no human expert has checked this work.
 
+## Re-run of another case split (added 2026-12-24)
+
+`issue1_rerun/` holds a program, with logs, for the different case split proposed in issue 1 by Solve Overnight. It finds no covering
+with 15 blocks and matches their search counts. It produces no proof certificates and shares the opening count above, so it is
+further evidence rather than a proof; see its README.
+
 ## Reproduce
 
 Tools as in the main README (CaDiCaL 3.0.1 c607304, drat-trim 2e3b2dc, cake_lpr a36874a), plus lrat-trim b30f400 and

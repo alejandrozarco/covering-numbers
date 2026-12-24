@@ -17,6 +17,8 @@ line.
     gpt-6-astra (OpenAI, via the Codex CLI);
   - two reviews of the $C(18,9,3)$ computation (`m9/audit/`): gpt-6-astra and Claude Fable 5.1, the second written
     before reading the first. Neither could check a proof, because the proofs were not kept.
+- The re-run of the case split from issue 1 (`m9/issue1_rerun/`, added 2026-12-24) was written by a separate Claude Opus agent that had
+  read the proposers' note. It produces no proof certificates.
 - The commits carry a `Co-Authored-By: Claude Opus 5.5` trailer.
 
 **Reviews.** The AI reviews found real errors, all fixed:
